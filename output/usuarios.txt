@@ -1,0 +1,5 @@
+ , njdsjns , 56
+Nombre =>  , Posicion => Pablo Guzman Gerente de Operaciones , Edad => 21
+Nombre => Pablo Guzman , Posicion => Gerente de TI , Edad => 21
+Nombre => David Alvarez , Posicion => Gerente de Integraciones , Edad => 20
+Nombre => Maria Lopez , Posicion => Analista de Soporte , Edad => 20
